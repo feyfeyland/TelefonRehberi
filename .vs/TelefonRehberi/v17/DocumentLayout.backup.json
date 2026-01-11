@@ -1,0 +1,136 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\fey_b\\source\\repos\\TelefonRehberi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F73FAAC9-B141-42F9-9665-D2B565F093D7}|TelefonRehberi\\TelefonRehberi.csproj|c:\\users\\fey_b\\source\\repos\\telefonrehberi\\telefonrehberi\\migrations\\20250507113233_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F73FAAC9-B141-42F9-9665-D2B565F093D7}|TelefonRehberi\\TelefonRehberi.csproj|solutionrelative:telefonrehberi\\migrations\\20250507113233_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F73FAAC9-B141-42F9-9665-D2B565F093D7}|TelefonRehberi\\TelefonRehberi.csproj|c:\\users\\fey_b\\source\\repos\\telefonrehberi\\telefonrehberi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F73FAAC9-B141-42F9-9665-D2B565F093D7}|TelefonRehberi\\TelefonRehberi.csproj|solutionrelative:telefonrehberi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F73FAAC9-B141-42F9-9665-D2B565F093D7}|TelefonRehberi\\TelefonRehberi.csproj|c:\\users\\fey_b\\source\\repos\\telefonrehberi\\telefonrehberi\\data\\phonedirectory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F73FAAC9-B141-42F9-9665-D2B565F093D7}|TelefonRehberi\\TelefonRehberi.csproj|solutionrelative:telefonrehberi\\data\\phonedirectory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F73FAAC9-B141-42F9-9665-D2B565F093D7}|TelefonRehberi\\TelefonRehberi.csproj|c:\\users\\fey_b\\source\\repos\\telefonrehberi\\telefonrehberi\\data\\phonedirectoryfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F73FAAC9-B141-42F9-9665-D2B565F093D7}|TelefonRehberi\\TelefonRehberi.csproj|solutionrelative:telefonrehberi\\data\\phonedirectoryfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F73FAAC9-B141-42F9-9665-D2B565F093D7}|TelefonRehberi\\TelefonRehberi.csproj|c:\\users\\fey_b\\source\\repos\\telefonrehberi\\telefonrehberi\\controllers\\personscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F73FAAC9-B141-42F9-9665-D2B565F093D7}|TelefonRehberi\\TelefonRehberi.csproj|solutionrelative:telefonrehberi\\controllers\\personscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F73FAAC9-B141-42F9-9665-D2B565F093D7}|TelefonRehberi\\TelefonRehberi.csproj|c:\\users\\fey_b\\source\\repos\\telefonrehberi\\telefonrehberi\\models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F73FAAC9-B141-42F9-9665-D2B565F093D7}|TelefonRehberi\\TelefonRehberi.csproj|solutionrelative:telefonrehberi\\models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F73FAAC9-B141-42F9-9665-D2B565F093D7}|TelefonRehberi\\TelefonRehberi.csproj|c:\\users\\fey_b\\source\\repos\\telefonrehberi\\telefonrehberi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F73FAAC9-B141-42F9-9665-D2B565F093D7}|TelefonRehberi\\TelefonRehberi.csproj|solutionrelative:telefonrehberi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20250507113233_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\fey_b\\source\\repos\\TelefonRehberi\\TelefonRehberi\\Migrations\\20250507113233_InitialCreate.cs",
+              "RelativeDocumentMoniker": "TelefonRehberi\\Migrations\\20250507113233_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\fey_b\\source\\repos\\TelefonRehberi\\TelefonRehberi\\Migrations\\20250507113233_InitialCreate.cs",
+              "RelativeToolTip": "TelefonRehberi\\Migrations\\20250507113233_InitialCreate.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T11:32:33.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PhoneDirectoryFactory.cs",
+              "DocumentMoniker": "C:\\Users\\fey_b\\source\\repos\\TelefonRehberi\\TelefonRehberi\\Data\\PhoneDirectoryFactory.cs",
+              "RelativeDocumentMoniker": "TelefonRehberi\\Data\\PhoneDirectoryFactory.cs",
+              "ToolTip": "C:\\Users\\fey_b\\source\\repos\\TelefonRehberi\\TelefonRehberi\\Data\\PhoneDirectoryFactory.cs",
+              "RelativeToolTip": "TelefonRehberi\\Data\\PhoneDirectoryFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T11:27:29.801Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\fey_b\\source\\repos\\TelefonRehberi\\TelefonRehberi\\Program.cs",
+              "RelativeDocumentMoniker": "TelefonRehberi\\Program.cs",
+              "ToolTip": "C:\\Users\\fey_b\\source\\repos\\TelefonRehberi\\TelefonRehberi\\Program.cs",
+              "RelativeToolTip": "TelefonRehberi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T11:01:43.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PhoneDirectory.cs",
+              "DocumentMoniker": "C:\\Users\\fey_b\\source\\repos\\TelefonRehberi\\TelefonRehberi\\Data\\PhoneDirectory.cs",
+              "RelativeDocumentMoniker": "TelefonRehberi\\Data\\PhoneDirectory.cs",
+              "ToolTip": "C:\\Users\\fey_b\\source\\repos\\TelefonRehberi\\TelefonRehberi\\Data\\PhoneDirectory.cs",
+              "RelativeToolTip": "TelefonRehberi\\Data\\PhoneDirectory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T10:47:35.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\fey_b\\source\\repos\\TelefonRehberi\\TelefonRehberi\\appsettings.json",
+              "RelativeDocumentMoniker": "TelefonRehberi\\appsettings.json",
+              "ToolTip": "C:\\Users\\fey_b\\source\\repos\\TelefonRehberi\\TelefonRehberi\\appsettings.json",
+              "RelativeToolTip": "TelefonRehberi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-05-07T10:41:55.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PersonsController.cs",
+              "DocumentMoniker": "C:\\Users\\fey_b\\source\\repos\\TelefonRehberi\\TelefonRehberi\\Controllers\\PersonsController.cs",
+              "RelativeDocumentMoniker": "TelefonRehberi\\Controllers\\PersonsController.cs",
+              "ToolTip": "C:\\Users\\fey_b\\source\\repos\\TelefonRehberi\\TelefonRehberi\\Controllers\\PersonsController.cs",
+              "RelativeToolTip": "TelefonRehberi\\Controllers\\PersonsController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowDAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T08:43:17.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\fey_b\\source\\repos\\TelefonRehberi\\TelefonRehberi\\Models\\Person.cs",
+              "RelativeDocumentMoniker": "TelefonRehberi\\Models\\Person.cs",
+              "ToolTip": "C:\\Users\\fey_b\\source\\repos\\TelefonRehberi\\TelefonRehberi\\Models\\Person.cs",
+              "RelativeToolTip": "TelefonRehberi\\Models\\Person.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T08:41:24.035Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
